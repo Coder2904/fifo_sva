@@ -52,7 +52,7 @@ scripts/regress.sh          # 6 configurations x 3 seeds, both simulators
 
 `scripts/run.sh [verilator|icarus|all] [seed] [WIDTH] [DEPTH]` selects the simulator, seed and parameters. A passing run ends with `RESULT: ALL TESTS PASSED`.
 
-To run on EDA Playground (Aldec Riviera-PRO, which is 4-state and runs the concurrent X property natively), see [docs/DOCUMENTATION.md](docs/DOCUMENTATION.md#10-running-on-eda-playground-riviera-pro).
+To run on EDA Playground (Aldec Riviera-PRO, which is 4-state and runs the concurrent X property natively), see [docs/DOCUMENTATION.pdf](docs/DOCUMENTATION.pdf#10-running-on-eda-playground-riviera-pro).
 
 ## The design
 
