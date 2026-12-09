@@ -52,7 +52,7 @@ scripts/regress.sh          # 6 configurations x 3 seeds, both simulators
 
 `scripts/run.sh [verilator|icarus|all] [seed] [WIDTH] [DEPTH]` selects the simulator, seed and parameters. A passing run ends with `RESULT: ALL TESTS PASSED`.
 
-To run on EDA Playground (Aldec Riviera-PRO, which is 4-state and runs the concurrent X property natively), see [docs/DOCUMENTATION.pdf](docs/DOCUMENTATION.pdf#10-running-on-eda-playground-riviera-pro).
+To run on EDA Playground (Aldec Riviera-PRO, which is 4-state and runs the concurrent X property natively), see [Docs/DOCUMENTATION.pdf](Docs/DOCUMENTATION.pdf#10-running-on-eda-playground-riviera-pro).
 
 ## The design
 
@@ -123,5 +123,5 @@ For M1 the assertion fires at 605 ns, on the first write attempted while full, *
 - The six `cover property` statements are accepted by Verilator but not reported there; the testbench counters stand in for them.
 - `DEPTH` must be a power of two; `DEPTH = 1` is not supported.
 
-Full details, the first-principles derivation of each property and the bug log are in [`docs/DOCUMENTATION.pdf`](docs/DOCUMENTATION.pdf).
+Full details, the first-principles derivation of each property and the bug log are in [`Docs/DOCUMENTATION.pdf`](Docs/DOCUMENTATION.pdf).
 
